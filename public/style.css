@@ -548,6 +548,85 @@ input[type="range"]::-moz-range-thumb {
     text-decoration: underline;
 }
 
+/* Guide Page */
+.guide-article {
+    text-align: left;
+}
+
+.guide-article .intro-text {
+    text-align: center;
+    margin-bottom: var(--space-lg);
+}
+
+.guide-section {
+    margin-top: var(--space-lg);
+}
+
+.guide-section h2 {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: var(--display-weight);
+    color: var(--color-ink);
+    margin-bottom: var(--space-xs);
+    max-width: none;
+}
+
+.guide-section p {
+    color: var(--color-ink-2);
+    line-height: 1.65;
+    margin-bottom: var(--space-sm);
+}
+
+.guide-section ul {
+    padding-left: var(--space-lg);
+    color: var(--color-ink-2);
+    line-height: 1.65;
+}
+
+.guide-section li {
+    margin-bottom: var(--space-xs);
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin-top: var(--space-sm);
+    border: var(--rule-hair) solid var(--color-rule);
+    border-radius: var(--radius-input);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--text-sm);
+    text-align: left;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: var(--space-sm) var(--space-md);
+    border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.comparison-table th {
+    background-color: var(--color-surface-tray);
+    color: var(--color-ink);
+    font-weight: 600;
+}
+
+.comparison-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.guide-cta {
+    margin-top: var(--space-xl);
+    text-align: center;
+}
+
+.guide-cta a {
+    display: inline-block;
+    text-decoration: none;
+}
+
 /* Responsive Design */
 @media (max-width: 1200px) {
     .ad-sidebar {

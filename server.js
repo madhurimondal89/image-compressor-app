@@ -29,6 +29,16 @@ app.use((req, res, next) => {
     next();
 });
 
+// Clean route for the compression guide page
+app.get('/guide', (req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+    res.sendFile(path.join(__dirname, 'public', 'guide.html'));
+});
+
+app.get('/guide.html', (req, res) => {
+    res.redirect(301, '/guide');
+});
+
 // Serve static frontend files with appropriate cache headers
 app.use(
     express.static(path.join(__dirname, 'public'), {
