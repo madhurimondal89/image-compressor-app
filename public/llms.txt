@@ -4,7 +4,7 @@
 
 ## Overview
 
-- [Image Compressor Pro](https://image-compressor.imagecompress.in/): Main web application for batch image compression (supports JPEG, PNG, WebP, and GIF).
+- [Image Compressor Pro](https://image-compressor.imagecompress.in/): Main web application for batch image compression (supports JPEG, PNG, WebP, GIF, BMP, SVG, and AVIF).
 - [Complete Guide to Image Compression](https://image-compressor.imagecompress.in/guide): Format comparison (JPEG vs PNG vs WebP), quality settings guide, and browser privacy details.
 - [Source Code on GitHub](https://github.com/madhurimondal89/image-compressor-app): Open-source repository under the MIT License.
 
